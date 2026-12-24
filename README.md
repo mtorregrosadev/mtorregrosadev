@@ -16,11 +16,14 @@
 
 <p align="center">Junior Developer | Computer Engineering Student | Tech Enthusiast</p>
 
-<p align="left">Passionate about creating technological solutions with real impact. After discovering programming through personal projects, I’ve deepened my skills with Python and web technologies. I enjoy engaging in hackathons and collaborative projects to solve problems with purpose.</p>
+<p align="left">I'm Marc, a Computer Engineering student at La Salle Campus Barcelona, based in Montgat, Catalonia 📍. I build things that solve real problems, from AI apps to hackathon wins. Lately I've been building <b>MultiTarget</b>, a university companion that syncs with Moodle, and <b>AlVolant</b>, an iPhone app for preparing and following bus services across Barcelona's transport network. I enjoy projects that promote sustainability, efficiency and social good. Always learning, always shipping.</p>
 
 ###
 
 <div align="center">
+  <a href="https://mtorregrosa.is-a.dev" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGxpbmUgeDE9IjIiIHkxPSIxMiIgeDI9IjIyIiB5Mj0iMTIiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D&label=&color=B84A6E&labelColor=&style=for-the-badge" height="25" alt="portfolio"  />
+  </a>
   <a href="https://www.linkedin.com/in/marclumbreras/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=B84A6E&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
@@ -33,7 +36,7 @@
 
 ###
 
-<p align="left">- 🎓 Education: Bachelor's in Computer Engineering at La Salle Campus Barcelona (2025-2029).<br>- 💼 Experience: Collaborator & Developer at Folderly. Previously at Algorithmics Barcelona and MICA ECO (Embedded Systems).<br>- 🥇 Awards: 1st Place at 8th TecnoCampus Hackathon (Project: Dewi).<br>- 🏆 Certifications: <a href="https://www.credly.com/badges/ae85b62a-931b-4352-839c-79d9648db7a6/linked_in_profile">IT Specialist - Python</a>.<br>- 🗣 Languages: Spanish (Native), Catalan (Native), English (Professional).<br>- 🔭  I'd like to collaborate on open source projects and hackathons.</p>
+<p align="left">- 🎓 Education: Bachelor's in Computer Engineering at La Salle Campus Barcelona (2025-2029).<br>- 💼 Experience: Collaborator & Developer at Folderly. Previously at Algorithmics Barcelona and MICA ECO (Embedded Systems).<br>- 🥇 Hackathons: 1st Place at the 8th TecnoCampus Hackathon (<a href="https://github.com/eduolihez/hackathon-Dewi">Dewi</a>), Winner MLH at Damm InterHack 2026 (<a href="https://devpost.com/software/ruta-damm">Ruta Damm</a>) and Winner MLH at Rodi HackEPS 2026 (<a href="https://devpost.com/software/rodinguer">Rödinguer</a>).<br>- 🏆 Certifications: <a href="https://www.credly.com/badges/ae85b62a-931b-4352-839c-79d9648db7a6/linked_in_profile">IT Specialist - Python</a>.<br>- 🗣 Languages: Spanish (Native), Catalan (Native), English (Professional).<br>- 🔭 I'd like to collaborate on open source projects and hackathons.<br>- 💻 Open to opportunities.<br>- 🐧 I use Arch, btw.</p>
 
 ###
 
