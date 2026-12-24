@@ -1,5 +1,5 @@
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=0:F0A0B8,100:B84A6E"  />
 </div>
 
 ###
@@ -22,10 +22,10 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/marclumbreras/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=B84A6E&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
   <a href="mailto:mtorregrosadev@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=B84A6E&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
   <br>
   <sub>Email: mtorregrosadev@gmail.com</sub>
@@ -58,22 +58,22 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
   <img width="12" />
-  <img src="https://img.shields.io/badge/Flet-blue?style=for-the-badge" height="30" alt="Flet" />
+  <img src="https://img.shields.io/badge/Flet-ECD6D8?style=for-the-badge" height="30" alt="Flet" />
   <img width="12" />
-  <img src="https://img.shields.io/badge/PlatformIO-orange?style=for-the-badge&logo=platformio&logoColor=white" height="30" alt="PlatformIO" />
+  <img src="https://img.shields.io/badge/PlatformIO-ECD6D8?style=for-the-badge&logo=platformio&logoColor=B84A6E" height="30" alt="PlatformIO" />
 </div>
 
 ###
 
 <h3 align="left">Cloud & IoT</h3>
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain.svg" height="40" alt="amazonwebservices logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino logo"  />
   <img width="12" />
-  <img src="https://img.shields.io/badge/ESP32-red?style=for-the-badge" height="30" alt="ESP32" />
+  <img src="https://img.shields.io/badge/ESP32-ECD6D8?style=for-the-badge&logo=espressif&logoColor=B84A6E" height="30" alt="ESP32" />
 </div>
 
 ###
@@ -82,7 +82,10 @@
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo" />
+  </picture>
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
   <img width="12" />
@@ -103,12 +106,12 @@
 ### 📊 My stats!
 <div align="center">
 
-[![GitHub Streak](https://github-readme-streak-stats-vijaypur.vercel.app?user=mtorregrosadev&theme=nord)](https://github-readme-streak-stats.herokuapp.com/?user=mtorregrosadev)
+[![GitHub Streak](https://streak-stats.demolab.com?user=mtorregrosadev&hide_border=true&border_radius=16&background=35,F4EFE6,ECD6D8&ring=B84A6E&fire=B84A6E&currStreakLabel=B84A6E&currStreakNum=16140F&sideNums=16140F&sideLabels=4A463D&dates=8A8476&stroke=DCD2C0)](https://github.com/DenverCoder1/github-readme-streak-stats)
 
 </div>
 
 <div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=0:B84A6E,100:F0A0B8"  />
 </div>
 
 
