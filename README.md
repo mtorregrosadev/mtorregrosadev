@@ -33,7 +33,7 @@
 
 ###
 
-<p align="left">- 🎓 Education: Bachelor's in Computer Engineering at La Salle Campus Barcelona (2025-2029).<br>- 💼 Experience: Co-op at MICA ECO (Embedded Systems).<br>- 🥇 Awards: 1st Place at 8th TecnoCampus Hackathon (Project: Dewi).<br>- 🏆 Certifications: <a href="https://www.credly.com/badges/ae85b62a-931b-4352-839c-79d9648db7a6/linked_in_profile">IT Specialist - Python</a>.<br>- 🗣 Languages: Spanish (Native), Catalan (Native), English (Professional).<br>- 🔭  I'd like to collaborate on open source projects and hackathons.</p>
+<p align="left">- 🎓 Education: Bachelor's in Computer Engineering at La Salle Campus Barcelona (2025-2029).<br>- 💼 Experience: Collaborator & Developer at Folderly. Previously at Algorithmics Barcelona and MICA ECO (Embedded Systems).<br>- 🥇 Awards: 1st Place at 8th TecnoCampus Hackathon (Project: Dewi).<br>- 🏆 Certifications: <a href="https://www.credly.com/badges/ae85b62a-931b-4352-839c-79d9648db7a6/linked_in_profile">IT Specialist - Python</a>.<br>- 🗣 Languages: Spanish (Native), Catalan (Native), English (Professional).<br>- 🔭  I'd like to collaborate on open source projects and hackathons.</p>
 
 ###
 
@@ -96,11 +96,38 @@
 
 ### 💼 Experience
 
-### Co-op @ MICA ECO
-*May 2025 - October 2025*
-- Focused on embedded software development with **C++** for **ESP32** microcontrollers.
-- Contributed to system architecture design leveraging **FreeRTOS** and **PlatformIO** for real-time task management.
-- Gained hands-on experience with **Git/GitHub** for collaborative workflows and version control.
+#### Collaborator & Developer @ Folderly
+*September 2026 — Present*
+
+- Collaborating on cross-platform mobile development with **React Native** and **Expo** for the student organization app.
+- Implementing offline-first data sync with **PowerSync** and **Supabase**, and automating build pipelines.
+
+`React Native` `Expo` `Supabase` `PowerSync`
+
+#### Summer Camp Programming Teacher @ Algorithmics Barcelona
+*May 2026 — October 2026 · Barcelona*
+
+- Teaching **programming**, computational thinking, and game development to students aged 6–18 in small, dynamic groups.
+- Translating complex technical concepts (logic, algorithms) into engaging lessons using innovative methodologies.
+
+`Teaching` `Python` `Game Dev`
+
+#### Engineering Apprentice @ MICA ECO
+*May 2025 — January 2026 · Barcelona*
+
+- Embedded software development with **C++** for **ESP32** microcontrollers on the Mica water recirculation system.
+- System architecture design leveraging **FreeRTOS** and **PlatformIO** for real-time task management.
+- Hands-on experience with **Git / GitHub** for version control, issue tracking and collaborative workflows.
+
+`C++` `ESP32` `FreeRTOS` `PlatformIO` `Git`
+
+#### Youth Activity Monitor @ CJS Som-hi Tots!
+*July 2023 — June 2025 · Barcelona*
+
+- Planning and running educational activities and summer camps for children.
+- Managing groups of children, resolving conflicts, and communicating with families.
+
+`Leadership` `Education` `Youth Work`
 ###
 
 ### 📊 My stats!
